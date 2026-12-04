@@ -37,8 +37,8 @@ catalogs:
       specifier: ^17.14.0
       version: 17.14.0
     groq:
-      specifier: ^6.3.0
-      version: 6.3.0
+      specifier: ^6.25.0
+      version: 6.27.0
     svelte:
       specifier: ^5.59.1
       version: 5.59.1
@@ -173,7 +173,7 @@ importers:
         version: 6.4.0(6f9bbb45d796be71e13d3b8c399454a9)
       groq:
         specifier: 'catalog:'
-        version: 6.3.0
+        version: 6.27.0
       react:
         specifier: ^19.2.8
         version: 19.2.8
@@ -237,7 +237,7 @@ importers:
         version: 2.5.1
       groq:
         specifier: 'catalog:'
-        version: 6.3.0
+        version: 6.27.0
       unplugin-icons:
         specifier: 'catalog:'
         version: 23.0.1(svelte@5.59.1(@typescript-eslint/types@8.74.0))
@@ -4299,8 +4299,8 @@ packages:
     resolution: {integrity: sha512-6TZD6H1y3P7zk0BQharjFa7BOivV9nFL6KKVZbRZRH0yOSSyu2xHglTO48b1/2mCEdYoBQpvE7rjCDUf6XmQYQ==}
     engines: {node: '>=18'}
 
-  groq@6.3.0:
-    resolution: {integrity: sha512-5IdTNLvtwbsP4ZjzxzAx1tMaX6iIiVpYJVeWYUEFWJveRGcLzitDpaHSmGs7XYUsDty7QxqJwE7LLa1WHAhyQQ==}
+  groq@6.27.0:
+    resolution: {integrity: sha512-RVXNmIBeFBAaMS3/NVs1hbS40kvIMqrWeUUXpxtY/FFC53raKQ/R9Inirb1ySgeWSDbmIg0M8dg2rHRcadnFmg==}
     engines: {node: '>=22.12'}
 
   gunzip-maybe@1.4.2:
@@ -9011,7 +9011,7 @@ snapshots:
       chokidar: 3.6.0
       debug: 4.4.3(supports-color@8.1.1)
       globby: 11.1.0
-      groq: 6.3.0
+      groq: 6.27.0
       groq-js: 1.30.3
       json5: 2.2.3
       lodash-es: 4.18.1
@@ -9331,7 +9331,7 @@ snapshots:
       '@sanity/visual-editing': 5.4.4(@sanity/client@7.23.0)(@sanity/types@6.4.0(@types/react@18.3.8))(@sveltejs/kit@2.70.4(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.1(@typescript-eslint/types@8.74.0))(vite@8.1.5(@types/node@24.19.2)(esbuild@0.28.1)(jiti@2.7.0)(terser@5.37.0)(tsx@4.22.4)(yaml@2.9.1)))(svelte@5.59.1(@typescript-eslint/types@8.74.0))(typescript@6.0.3)(vite@8.1.5(@types/node@24.19.2)(esbuild@0.28.1)(jiti@2.7.0)(terser@5.37.0)(tsx@4.22.4)(yaml@2.9.1)))(react-dom@19.2.8(react@19.2.8))(react-is@19.2.7)(react@19.2.8)(styled-components@6.5.2(css-to-react-native@3.2.0)(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(svelte@5.59.1(@typescript-eslint/types@8.74.0))(typescript@6.0.3)
       '@sveltejs/kit': 2.70.4(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.1(@typescript-eslint/types@8.74.0))(vite@8.1.5(@types/node@24.19.2)(esbuild@0.28.1)(jiti@2.7.0)(terser@5.37.0)(tsx@4.22.4)(yaml@2.9.1)))(svelte@5.59.1(@typescript-eslint/types@8.74.0))(typescript@6.0.3)(vite@8.1.5(@types/node@24.19.2)(esbuild@0.28.1)(jiti@2.7.0)(terser@5.37.0)(tsx@4.22.4)(yaml@2.9.1))
       fast-deep-equal: 3.1.3
-      groq: 6.3.0
+      groq: 6.27.0
       sanity: 6.4.0(@noble/hashes@2.0.1)(@types/node@24.19.2)(@types/react@18.3.8)(esbuild@0.28.1)(jiti@2.7.0)(oxfmt@0.79.0(svelte@5.59.1(@typescript-eslint/types@8.74.0)))(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(styled-components@6.5.2(css-to-react-native@3.2.0)(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(terser@5.37.0)(typescript@6.0.3)
       svelte: 5.59.1(@typescript-eslint/types@8.74.0)
     transitivePeerDependencies:
@@ -11184,7 +11184,7 @@ snapshots:
 
   groq@3.88.1-typegen-experimental.0: {}
 
-  groq@6.3.0: {}
+  groq@6.27.0: {}
 
   gunzip-maybe@1.4.2:
     dependencies:
