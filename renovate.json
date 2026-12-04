@@ -7,7 +7,7 @@
     {
       "description": "Group sanity related packages",
       "groupName": "sanity",
-      "matchPackageNames": ["sanity", "@sanity/*", "@portabletext/*"],
+      "matchPackageNames": ["sanity", "@sanity/*", "@portabletext/*", "groq"],
       "group": {
         "semanticCommitType": "fix"
       },
