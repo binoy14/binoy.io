@@ -41,8 +41,8 @@ allowBuilds:
   esbuild: false
 
 catalog:
-  '@sanity/client': '^7.23.0'
-  '@sanity/image-url': '^2.1.1'
+  '@sanity/client': '^7.28.0'
+  '@sanity/image-url': '^2.2.0'
   '@sveltejs/adapter-vercel': '^6.3.5'
   '@sveltejs/kit': '^2.70.4'
   '@sveltejs/vite-plugin-svelte': '^7.3.2'
