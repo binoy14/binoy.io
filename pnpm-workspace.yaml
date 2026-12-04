@@ -2,8 +2,14 @@ packages:
   - 'apps/*'
   - 'packages/*'
 
+lockfile:
+  format: v13
+
 minimumReleaseAge: 4320
 minimumReleaseAgeExclude:
+  # pnpm bootstraps the pinned release with a platform-specific executable.
+  - 'pnpm@12.26.0'
+  - '@pnpm/exe.*'
   - '@sanity/*'
   - 'sanity'
   - '@portabletext/*'
