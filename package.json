@@ -23,7 +23,7 @@
     "*.{js,jsx,ts,tsx,svelte,css,json,md}": "oxfmt --no-error-on-unmatched-pattern"
   },
   "engines": {
-    "pnpm": ">=11"
+    "pnpm": ">=12"
   },
-  "packageManager": "pnpm@11.9.0"
+  "packageManager": "pnpm@12.26.0"
 }
