@@ -235,7 +235,7 @@ catalogs:
       specifier: ^23.0.1
       version: 23.0.1
     vite:
-      specifier: ^8.4.0
+      specifier: ^8.4.1
       version: 8.4.1
     vitest:
       specifier: ^4.1.12
