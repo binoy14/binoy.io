@@ -19,7 +19,7 @@
   },
   "devDependencies": {
     "@binoy/eslint-config": "workspace:*",
-    "@iconify/json": "^2.2.564",
+    "@iconify/json": "^2.2.565",
     "@sveltejs/adapter-vercel": "catalog:",
     "@sveltejs/kit": "catalog:",
     "@sveltejs/vite-plugin-svelte": "catalog:",
@@ -30,7 +30,7 @@
     "@typescript-eslint/parser": "^8.74.0",
     "eslint": "catalog:",
     "globals": "catalog:",
-    "happy-dom": "20.9.0",
+    "happy-dom": "20.14.6",
     "svelte": "catalog:",
     "svelte-check": "catalog:",
     "tailwindcss": "catalog:",
