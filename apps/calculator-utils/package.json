@@ -14,7 +14,7 @@
     "lint": "eslint ."
   },
   "dependencies": {
-    "@fontsource/roboto": "^5.3.0",
+    "@fontsource/roboto": "^5.3.1",
     "@vercel/analytics": "catalog:"
   },
   "devDependencies": {
