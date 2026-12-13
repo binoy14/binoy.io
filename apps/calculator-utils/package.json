@@ -8,8 +8,8 @@
     "dev": "vite dev",
     "build": "vite build",
     "preview": "vite preview",
-    "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
-    "check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch",
+    "check": "svelte-kit sync && svelte-check --tsgo --tsconfig ./tsconfig.json",
+    "check:watch": "svelte-kit sync && svelte-check --tsgo --tsconfig ./tsconfig.json --watch",
     "test": "vitest run",
     "lint": "eslint ."
   },
@@ -28,6 +28,7 @@
     "@testing-library/svelte": "^5.4.2",
     "@typescript-eslint/eslint-plugin": "^8.75.0",
     "@typescript-eslint/parser": "^8.75.0",
+    "@typescript/native": "catalog:",
     "eslint": "catalog:",
     "globals": "catalog:",
     "happy-dom": "21.0.4",
