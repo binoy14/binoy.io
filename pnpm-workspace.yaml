@@ -51,7 +51,7 @@ catalog:
   classnames: '^2.5.1'
   eslint: '^9.39.5'
   globals: '^17.15.0'
-  groq: '^6.28.1'
+  groq: '^6.28.2'
   svelte: '^5.60.2'
   svelte-check: '^4.7.9'
   tailwindcss: '^4.3.5'
