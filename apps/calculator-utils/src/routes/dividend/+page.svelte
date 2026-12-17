@@ -5,7 +5,7 @@
   import Input from '$lib/components/Input.svelte';
   import { calculateInvestmentReturn, calendarFormatter } from '$lib/utils';
 
-  let investmentAmountEl: HTMLInputElement | undefined;
+  let investmentAmountEl: HTMLInputElement | undefined = $state(undefined);
 
   let investmentAmount: number | undefined = $state(undefined);
   let apy: number | undefined = $state(undefined);
@@ -66,7 +66,7 @@
 <Input
   oninput={calculateDividend}
   name="investmentAmount"
-  input={investmentAmountEl}
+  bind:input={investmentAmountEl}
   bind:value={investmentAmount}
   onclick={handleInvestmentClear}
   label="Investment Amount:"

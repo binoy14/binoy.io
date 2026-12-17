@@ -10,7 +10,7 @@
   let tax: number | undefined = $state(undefined);
   let finalPrice: number | undefined = $state(0);
 
-  let priceInput: HTMLInputElement | undefined;
+  let priceInput: HTMLInputElement | undefined = $state(undefined);
 
   const allowedDiscounts = [10, 15, 20, 25, 30];
   const allowedTaxes = [5, 7, 7.25, 10];
@@ -61,7 +61,7 @@
   oninput={calculateDiscount}
   bind:value={price}
   onclick={handleClear}
-  input={priceInput}
+  bind:input={priceInput}
 />
 
 <ButtonInput
