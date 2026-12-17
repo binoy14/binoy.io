@@ -277,7 +277,7 @@ importers:
         specifier: workspace:*
         version: link:../../packages/config-eslint
       '@iconify/json':
-        specifier: ^2.2.568
+        specifier: ^2.2.569
         version: 2.2.569
       '@sveltejs/adapter-vercel':
         specifier: 'catalog:'
