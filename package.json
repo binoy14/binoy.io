@@ -16,7 +16,7 @@
     "eslint": "catalog:",
     "husky": "^9.1.7",
     "lint-staged": "^17.7.0",
-    "oxfmt": "^0.82.0",
+    "oxfmt": "^0.83.0",
     "turbo": "^2.11.14"
   },
   "lint-staged": {
