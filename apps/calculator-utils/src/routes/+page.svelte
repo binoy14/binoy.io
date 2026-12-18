@@ -5,7 +5,7 @@
   import Input from '$lib/components/Input.svelte';
   import { percentFormatter } from '$lib/utils';
 
-  let priceInput: HTMLInputElement | undefined;
+  let priceInput: HTMLInputElement | undefined = $state(undefined);
 
   let price: number | undefined = $state(undefined);
   let tip: number | undefined = $state(undefined);
@@ -57,7 +57,7 @@
   oninput={calculateTip}
   bind:value={price}
   onclick={handleClear}
-  input={priceInput}
+  bind:input={priceInput}
 />
 
 <ButtonInput
