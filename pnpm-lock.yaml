@@ -217,11 +217,11 @@ catalogs:
       specifier: ^6.28.2
       version: 6.28.2
     svelte:
-      specifier: ^5.61.0
+      specifier: ^5.61.1
       version: 5.61.1
     svelte-check:
-      specifier: ^4.8.0
-      version: 4.8.0
+      specifier: ^4.8.1
+      version: 4.8.1
     tailwindcss:
       specifier: ^4.3.5
       version: 4.3.5
@@ -317,7 +317,7 @@ importers:
         version: 5.61.1(@typescript-eslint/types@8.76.0)
       svelte-check:
         specifier: 'catalog:'
-        version: 4.8.0(picomatch@4.0.7)(svelte@5.61.1(@typescript-eslint/types@8.76.0))(typescript@6.0.3)
+        version: 4.8.1(picomatch@4.0.7)(svelte@5.61.1(@typescript-eslint/types@8.76.0))(typescript@6.0.3)
       tailwindcss:
         specifier: 'catalog:'
         version: 4.3.5
@@ -457,10 +457,10 @@ importers:
         version: 5.61.1(@typescript-eslint/types@8.76.0)
       svelte-check:
         specifier: 'catalog:'
-        version: 4.8.0(picomatch@4.0.7)(svelte@5.61.1(@typescript-eslint/types@8.76.0))(typescript@6.0.3)
+        version: 4.8.1(picomatch@4.0.7)(svelte@5.61.1(@typescript-eslint/types@8.76.0))(typescript@6.0.3)
       svelte-highlight:
-        specifier: ^7.27.1
-        version: 7.27.1
+        specifier: ^7.28.1
+        version: 7.28.1
       tailwindcss:
         specifier: 'catalog:'
         version: 4.3.5
@@ -5941,8 +5941,8 @@ packages:
     resolution: {integrity: sha512-ot0WnXS9fgdkgIcePe6RHNk1WA8+muPa6cSjeR3V8K27q9BB1rTE3R1p7Hv0z1ZyAc8s6Vvv8DIyWf681MAt0w==}
     engines: {node: '>= 0.4'}
 
-  svelte-check@4.8.0:
-    resolution: {integrity: sha512-ODLTE5asl7FuWP3C6pKnsYCaf+oGia/aMTVTFFH4prVHU+CKjKTNekdailb4ct8GWjMJJmacVEmyp7G59NaHdg==}
+  svelte-check@4.8.1:
+    resolution: {integrity: sha512-+EYF9/vsTxIbJypB+1mFz1BU7hCPWphsk+Nl9Ox/x98I6lHvwIdeK6D0mNCUXl2U42BKIpycqvgLWVaMS7zOOg==}
     engines: {node: '>= 18.0.0'}
     hasBin: true
     peerDependencies:
@@ -5958,8 +5958,8 @@ packages:
       svelte:
         optional: true
 
-  svelte-highlight@7.27.1:
-    resolution: {integrity: sha512-FTAhl3pZxSqjbjjoQDj3E6ewKRiOxqoDwC6lOtffWCutef5pq2PqUNCKMJQI0+IztM+J90l8O1//R6SYs7gAiw==}
+  svelte-highlight@7.28.1:
+    resolution: {integrity: sha512-YF8XxMYyeyR8P7N2+r46fGxN0o7btP26T6w8ZD31eS4TDadCdjDifJsz2q+HMPzTUrJIOpA5gpV8MXDdFDtTnA==}
 
   svelte@5.61.1:
     resolution: {integrity: sha512-2YU/U7NOZETqZwyug2CM/tGF361yMEq6XwRvs1pArKGUixpLTbPKUN8oFuDi26Vtzj0QDuullT3NEAuRW4j0FQ==}
@@ -12639,7 +12639,7 @@ snapshots:
 
   supports-preserve-symlinks-flag@1.0.0: {}
 
-  svelte-check@4.8.0(picomatch@4.0.7)(svelte@5.61.1(@typescript-eslint/types@8.76.0))(typescript@6.0.3):
+  svelte-check@4.8.1(picomatch@4.0.7)(svelte@5.61.1(@typescript-eslint/types@8.76.0))(typescript@6.0.3):
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       '@sveltejs/load-config': 0.2.4
@@ -12664,7 +12664,7 @@ snapshots:
     optionalDependencies:
       svelte: 5.61.1(@typescript-eslint/types@8.76.0)
 
-  svelte-highlight@7.27.1: {}
+  svelte-highlight@7.28.1: {}
 
   svelte@5.61.1(@typescript-eslint/types@8.76.0):
     dependencies:
