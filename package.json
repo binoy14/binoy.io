@@ -17,7 +17,7 @@
     "husky": "^9.1.7",
     "lint-staged": "^17.7.0",
     "oxfmt": "^0.83.0",
-    "turbo": "^2.11.14"
+    "turbo": "^2.11.17"
   },
   "lint-staged": {
     "*.{js,jsx,ts,tsx,svelte,css,json,md}": "oxfmt --no-error-on-unmatched-pattern"
