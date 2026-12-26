@@ -41,7 +41,7 @@ allowBuilds:
   esbuild: false
 
 catalog:
-  '@sanity/client': '^7.28.0'
+  '@sanity/client': '^8.18.0'
   '@sanity/image-url': '^2.2.0'
   '@sveltejs/adapter-vercel': '^6.3.5'
   '@sveltejs/kit': '^2.70.4'
@@ -51,7 +51,7 @@ catalog:
   classnames: '^2.5.1'
   eslint: '^10.17.0'
   globals: '^17.15.0'
-  groq: '^6.28.2'
+  groq: '^7.1.0'
   svelte: '^5.61.1'
   svelte-check: '^4.8.1'
   tailwindcss: '^4.3.5'
