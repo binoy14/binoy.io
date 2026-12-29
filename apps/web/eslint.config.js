@@ -21,4 +21,11 @@ export default [
     ],
   },
   ...customConfig,
+  {
+    files: ['src/lib/groq/sanity.types.ts'],
+    rules: {
+      // Sanity TypeGen emits an empty interface to support older clients.
+      '@typescript-eslint/no-empty-object-type': 'off',
+    },
+  },
 ];

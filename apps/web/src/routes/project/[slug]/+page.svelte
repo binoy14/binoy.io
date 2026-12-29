@@ -3,7 +3,8 @@
   import { imageBuilder } from '$lib/sanityClient.js';
   import { Image } from '@unpic/svelte';
   import { resolve } from '$app/paths';
-  import { useQuery, stegaClean } from '@sanity/sveltekit';
+  import { stegaClean } from '@sanity/sveltekit';
+  import { useQuery } from '@sanity/sveltekit/query';
   import type { GetProjectBySlugResult } from '$lib/groq/sanity.types';
   import Seo from '$lib/Seo.svelte';
   import { absoluteUrl } from '$lib/seo';

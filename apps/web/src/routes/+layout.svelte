@@ -5,7 +5,9 @@
   import { dev } from '$app/environment';
   import { inject } from '@vercel/analytics';
   import { injectSpeedInsights } from '@vercel/speed-insights/sveltekit';
-  import { PreviewMode, QueryLoader, VisualEditing } from '@sanity/sveltekit';
+  import { PreviewMode } from '@sanity/sveltekit/preview';
+  import { QueryLoader } from '@sanity/sveltekit/query';
+  import { VisualEditing } from '@sanity/sveltekit/visual-editing';
   import { sanityClient } from '$lib/sanityClient';
   import type { NavLinks } from '$lib/navigationTypes';
   import type { LayoutProps } from './$types';

@@ -2,7 +2,8 @@
   import BlockContent from '$lib/blockContent/BlockContent.svelte';
   import { type InputValue } from '@portabletext/svelte';
   import { resolve } from '$app/paths';
-  import { useQuery, stegaClean } from '@sanity/sveltekit';
+  import { stegaClean } from '@sanity/sveltekit';
+  import { useQuery } from '@sanity/sveltekit/query';
   import type { GetBlogBySlugResult } from '$lib/groq/sanity.types';
   import Seo from '$lib/Seo.svelte';
   import { absoluteUrl, blogPostingJsonLd } from '$lib/seo';

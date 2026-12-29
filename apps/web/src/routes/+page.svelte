@@ -1,7 +1,8 @@
 <script lang="ts">
   import { Image } from '@unpic/svelte';
   import { resolve } from '$app/paths';
-  import { useQuery, stegaClean } from '@sanity/sveltekit';
+  import { stegaClean } from '@sanity/sveltekit';
+  import { useQuery } from '@sanity/sveltekit/query';
   import type { GetProjectsResult } from '$lib/groq/sanity.types';
   import Seo from '$lib/Seo.svelte';
   import { personJsonLd, websiteJsonLd } from '$lib/seo';
@@ -40,11 +41,15 @@
   <p class="gen-line text-terminal-muted mb-5 h-4 font-mono text-xs">
     &gt; resolving {projects.length} project{projects.length === 1 ? '' : 's'}<span
       class="gen-dot"
-      style="animation-delay:1.3s">.</span
-    ><span class="gen-dot" style="animation-delay:1.5s">.</span><span
-      class="gen-dot"
-      style="animation-delay:1.7s">.</span
+      style="animation-delay:1.3s"
     >
+      .
+    </span><span class="gen-dot" style="animation-delay:1.5s">.</span><span
+      class="gen-dot"
+      style="animation-delay:1.7s"
+    >
+      .
+    </span>
   </p>
 
   <div class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
