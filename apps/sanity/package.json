@@ -9,7 +9,7 @@
     "preview": "sanity start",
     "deploy": "sanity deploy",
     "lint": "eslint .",
-    "extract": "sanity schema extract --workspace website --path '../web/src/lib/groq/sanity-schema.json' --enforce-required-fields",
+    "extract": "sanity schema extract --workspace website --path '../web/src/lib/groq/sanity-schema.json' --enforce-required-fields --force",
     "typegen": "pnpm run extract && sanity typegen generate"
   },
   "dependencies": {

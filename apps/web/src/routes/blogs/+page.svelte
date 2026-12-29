@@ -1,6 +1,7 @@
 <script lang="ts">
   import { resolve } from '$app/paths';
-  import { useQuery, stegaClean } from '@sanity/sveltekit';
+  import { stegaClean } from '@sanity/sveltekit';
+  import { useQuery } from '@sanity/sveltekit/query';
   import type { GetBlogsResult } from '$lib/groq/sanity.types';
   import Seo from '$lib/Seo.svelte';
 
