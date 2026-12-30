@@ -2,8 +2,8 @@
   import { resolve } from '$app/paths';
   import { stegaClean } from '@sanity/sveltekit';
   import { useQuery } from '@sanity/sveltekit/query';
-  import type { GetBlogsResult } from '$lib/groq/sanity.types';
-  import Seo from '$lib/Seo.svelte';
+  import type { GetBlogsResult } from '#lib/groq/sanity.types.js';
+  import Seo from '#lib/Seo.svelte';
 
   const description =
     'Articles on full stack engineering, software architecture, and building for the web.';
@@ -38,7 +38,7 @@
     <a
       class="group border-terminal-border hover:bg-terminal-accent/5 -mx-4 block rounded-md border-t px-4 py-5.5 no-underline transition-colors"
       class:border-b={i === blogs.length - 1}
-      href={resolve(`/blogs/${stegaClean(blog.slug.current)}`)}
+      href={resolve('/blogs/[slug]', { slug: stegaClean(blog.slug.current) })}
     >
       <h2
         class="text-terminal-text group-hover:text-terminal-accent font-mono text-base font-semibold transition-colors"

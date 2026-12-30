@@ -1,13 +1,13 @@
 <script lang="ts">
-  import BlockContent from '$lib/blockContent/BlockContent.svelte';
-  import { imageBuilder } from '$lib/sanityClient.js';
+  import BlockContent from '#lib/blockContent/BlockContent.svelte';
+  import { imageBuilder } from '#lib/sanityClient.js';
   import { Image } from '@unpic/svelte';
   import { resolve } from '$app/paths';
   import { stegaClean } from '@sanity/sveltekit';
   import { useQuery } from '@sanity/sveltekit/query';
-  import type { GetProjectBySlugResult } from '$lib/groq/sanity.types';
-  import Seo from '$lib/Seo.svelte';
-  import { absoluteUrl } from '$lib/seo';
+  import type { GetProjectBySlugResult } from '#lib/groq/sanity.types.js';
+  import Seo from '#lib/Seo.svelte';
+  import { absoluteUrl } from '#lib/seo.js';
 
   let { data } = $props();
   const query = $derived(useQuery<GetProjectBySlugResult>(data));

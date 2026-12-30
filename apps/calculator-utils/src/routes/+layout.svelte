@@ -6,8 +6,8 @@
   import Discount from 'virtual:icons/ic/outline-discount';
   import MoneyInsert from 'virtual:icons/uil/money-insert';
   import Percent from 'virtual:icons/ic/baseline-percent';
-  import { page } from '$app/stores';
-  import { dev } from '$app/environment';
+  import { page } from '$app/state';
+  import { dev } from '$app/env';
   import { resolve } from '$app/paths';
   interface Props {
     children?: import('svelte').Snippet;
@@ -38,9 +38,9 @@
       path: '/percent-difference',
       icon: Percent,
     },
-  ];
+  ] as const;
 
-  let path = $derived($page.url.pathname);
+  let path = $derived(page.route.id);
 </script>
 
 <main class="min-h-screen min-w-full">
@@ -52,7 +52,7 @@
   <div class="mx-auto grid h-full max-w-lg grid-cols-4 font-medium">
     {#each pages as page (page.path)}
       <a
-        href={resolve(page.path as Parameters<typeof resolve>[0])}
+        href={resolve(page.path)}
         class="group inline-flex flex-col items-center justify-center px-2 hover:bg-gray-50 {page.path ===
         path
           ? 'text-blue-600'

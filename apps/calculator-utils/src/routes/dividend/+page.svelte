@@ -1,9 +1,9 @@
 <script lang="ts">
   import { onMount } from 'svelte';
-  import ButtonInput from '$lib/components/ButtonInput.svelte';
-  import PriceDisplay from '$lib/components/PriceDisplay.svelte';
-  import Input from '$lib/components/Input.svelte';
-  import { calculateInvestmentReturn, calendarFormatter } from '$lib/utils';
+  import ButtonInput from '#lib/components/ButtonInput.svelte';
+  import PriceDisplay from '#lib/components/PriceDisplay.svelte';
+  import Input from '#lib/components/Input.svelte';
+  import { calculateInvestmentReturn, calendarFormatter } from '#lib/utils/index.js';
 
   let investmentAmountEl: HTMLInputElement | undefined = $state(undefined);
 
@@ -101,5 +101,6 @@
 <button
   onclick={handleReset}
   class="mt-4 w-full rounded-sm border border-red-400 bg-white px-4 py-2 font-bold text-red-600 shadow-sm"
-  >Reset</button
 >
+  Reset
+</button>

@@ -1,8 +1,8 @@
 <script lang="ts">
   import { stegaClean } from '@sanity/sveltekit';
   import { useQuery } from '@sanity/sveltekit/query';
-  import type { GetContactsResult } from '$lib/groq/sanity.types';
-  import Seo from '$lib/Seo.svelte';
+  import type { GetContactsResult } from '#lib/groq/sanity.types.js';
+  import Seo from '#lib/Seo.svelte';
 
   function getDisplayValue(link: string) {
     return stegaClean(link)

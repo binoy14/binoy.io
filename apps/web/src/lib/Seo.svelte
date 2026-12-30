@@ -1,6 +1,6 @@
 <script lang="ts">
   import { page } from '$app/state';
-  import { SITE_NAME, SITE_TITLE_SEPARATOR, DEFAULT_DESCRIPTION, absoluteUrl } from '$lib/seo';
+  import { SITE_NAME, SITE_TITLE_SEPARATOR, DEFAULT_DESCRIPTION, absoluteUrl } from '#lib/seo.js';
 
   interface Props {
     /** Page-specific title; the site name is appended automatically. */

@@ -1,5 +1,5 @@
-import { getProjectBySlug, getProjectBySlugPreview } from '$lib/groq/getProjectBySlug';
-import type { GetProjectBySlugResult } from '$lib/groq/sanity.types.js';
+import { getProjectBySlug, getProjectBySlugPreview } from '#lib/groq/getProjectBySlug.js';
+import type { GetProjectBySlugResult } from '#lib/groq/sanity.types.js';
 import { error } from '@sveltejs/kit';
 
 export async function load({ locals, params }) {
@@ -9,9 +9,7 @@ export async function load({ locals, params }) {
   });
 
   if (!initial.data) {
-    return error(404, {
-      message: 'Project not found',
-    });
+    error(404, 'Project not found');
   }
 
   return {

@@ -1,9 +1,9 @@
 <script lang="ts">
   import { onMount } from 'svelte';
-  import ButtonInput from '$lib/components/ButtonInput.svelte';
-  import PriceDisplay from '$lib/components/PriceDisplay.svelte';
-  import Input from '$lib/components/Input.svelte';
-  import { percentFormatter } from '$lib';
+  import ButtonInput from '#lib/components/ButtonInput.svelte';
+  import PriceDisplay from '#lib/components/PriceDisplay.svelte';
+  import Input from '#lib/components/Input.svelte';
+  import { percentFormatter } from '#lib/utils/index.js';
 
   let price: number | undefined = $state(undefined);
   let discount: number | undefined = $state(undefined);

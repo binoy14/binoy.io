@@ -1,4 +1,6 @@
+import adapter from '@sveltejs/adapter-vercel';
 import { sveltekit } from '@sveltejs/kit/vite';
+import { vitePreprocess } from '@sveltejs/vite-plugin-svelte';
 import { defineConfig } from 'vitest/config';
 import Icons from 'unplugin-icons/vite';
 import tailwindcss from '@tailwindcss/vite';
@@ -9,7 +11,10 @@ export default defineConfig({
     strictPort: true,
   },
   plugins: [
-    sveltekit(),
+    sveltekit({
+      preprocess: vitePreprocess(),
+      adapter: adapter(),
+    }),
     tailwindcss(),
     Icons({
       compiler: 'svelte',

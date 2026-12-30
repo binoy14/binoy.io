@@ -1,15 +1,15 @@
 <script lang="ts">
   import '../app.css';
   import { Footer } from '@binoy/ui';
-  import Navigation from '$lib/Navigation.svelte';
-  import { dev } from '$app/environment';
+  import Navigation from '#lib/Navigation.svelte';
+  import { dev } from '$app/env';
   import { inject } from '@vercel/analytics';
-  import { injectSpeedInsights } from '@vercel/speed-insights/sveltekit';
+  import { injectSpeedInsights } from '@vercel/speed-insights/sveltekit-next';
   import { PreviewMode } from '@sanity/sveltekit/preview';
   import { QueryLoader } from '@sanity/sveltekit/query';
   import { VisualEditing } from '@sanity/sveltekit/visual-editing';
-  import { sanityClient } from '$lib/sanityClient';
-  import type { NavLinks } from '$lib/navigationTypes';
+  import { sanityClient } from '#lib/sanityClient.js';
+  import type { NavLinks } from '#lib/navigationTypes.js';
   import type { LayoutProps } from './$types';
 
   let { children, data }: LayoutProps = $props();
@@ -22,15 +22,15 @@
   const links: NavLinks[] = [
     {
       text: 'Home',
-      link: '',
+      link: '/',
     },
     {
       text: 'Blogs',
-      link: 'blogs',
+      link: '/blogs',
     },
     {
       text: 'Contact',
-      link: 'contact',
+      link: '/contact',
     },
   ];
 </script>

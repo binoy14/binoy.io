@@ -1,19 +1,15 @@
-/// <reference types="@sveltejs/kit" />
-/// <reference no-default-lib="true"/>
-/// <reference lib="esnext" />
-/// <reference lib="webworker" />
-
-import { build, files, version } from '$service-worker';
-
-const sw = self as unknown as ServiceWorkerGlobalScope;
+import { version } from '$app/env';
+import { assets, immutable } from '$app/manifest';
+import { asset } from '$app/paths';
+import { self as sw } from '$app/service-worker';
 
 // Create a unique cache name for this deployment
 const CACHE = `cache-${version}`;
 
-const ASSETS = [
-  ...build, // the app itself
-  ...files, // everything in `static`
-];
+const ASSETS = new Set([
+  ...immutable.map(({ path }) => new URL(path, sw.registration.scope).href),
+  ...assets.map(({ path }) => new URL(asset(path), sw.registration.scope).href),
+]);
 
 sw.addEventListener('install', (event) => {
   // Create a new cache and add all files to it
@@ -44,12 +40,11 @@ sw.addEventListener('fetch', (event) => {
   }
 
   async function respond(): Promise<Response> {
-    const url = new URL(event.request.url);
     const cache = await caches.open(CACHE);
 
-    // `build`/`files` can always be served from the cache
-    if (ASSETS.includes(url.pathname)) {
-      const response = await cache.match(url.pathname);
+    // Build output and static assets can always be served from the cache.
+    if (ASSETS.has(event.request.url)) {
+      const response = await cache.match(event.request);
 
       if (response) {
         return response;
