@@ -459,8 +459,8 @@ importers:
         specifier: 'catalog:'
         version: 4.8.1(picomatch@4.0.7)(svelte@5.61.1(@typescript-eslint/types@8.79.0))(typescript@6.0.3)
       svelte-highlight:
-        specifier: ^7.28.1
-        version: 7.28.1
+        specifier: ^8.0.0
+        version: 8.0.3(svelte@5.61.1(@typescript-eslint/types@8.79.0))
       tailwindcss:
         specifier: 'catalog:'
         version: 4.3.5
@@ -5923,8 +5923,13 @@ packages:
       svelte:
         optional: true
 
-  svelte-highlight@7.28.1:
-    resolution: {integrity: sha512-YF8XxMYyeyR8P7N2+r46fGxN0o7btP26T6w8ZD31eS4TDadCdjDifJsz2q+HMPzTUrJIOpA5gpV8MXDdFDtTnA==}
+  svelte-highlight@8.0.3:
+    resolution: {integrity: sha512-SgoVX+jc32AZF7Ld4RuYnHZVLdwH84Ux4L384OI3GHALQe4PUTj8oVrl8rCRYio0DXXfa+W/vzyv+wEDLZFxmg==}
+    peerDependencies:
+      svelte: ^5.26.0
+    peerDependenciesMeta:
+      svelte:
+        optional: true
 
   svelte@5.61.1:
     resolution: {integrity: sha512-2YU/U7NOZETqZwyug2CM/tGF361yMEq6XwRvs1pArKGUixpLTbPKUN8oFuDi26Vtzj0QDuullT3NEAuRW4j0FQ==}
@@ -12727,7 +12732,9 @@ snapshots:
     optionalDependencies:
       svelte: 5.61.1(@typescript-eslint/types@8.79.0)
 
-  svelte-highlight@7.28.1: {}
+  svelte-highlight@8.0.3(svelte@5.61.1(@typescript-eslint/types@8.79.0)):
+    optionalDependencies:
+      svelte: 5.61.1(@typescript-eslint/types@8.79.0)
 
   svelte@5.61.1(@typescript-eslint/types@8.79.0):
     dependencies:
