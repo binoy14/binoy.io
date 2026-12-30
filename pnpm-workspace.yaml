@@ -50,7 +50,7 @@ catalog:
   '@vercel/analytics': '^2.0.1'
   classnames: '^2.5.1'
   eslint: '^10.17.0'
-  globals: '^17.15.0'
+  globals: '^17.15.1'
   groq: '^7.1.0'
   svelte: '^5.61.1'
   svelte-check: '^4.8.1'
