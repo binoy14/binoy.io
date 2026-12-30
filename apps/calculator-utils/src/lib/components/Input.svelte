@@ -5,7 +5,7 @@
     name: string;
     label: string;
     input: HTMLInputElement | undefined;
-    oninput: (e: Event) => void;
+    oninput?: (e: Event) => void;
     onclick: () => void;
     value: number | undefined;
   }

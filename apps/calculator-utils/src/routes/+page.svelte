@@ -7,39 +7,21 @@
 
   let priceInput: HTMLInputElement | undefined = $state(undefined);
 
-  let price: number | undefined = $state(undefined);
+  let subtotal: number | undefined = $state(undefined);
+  let tax: number | undefined = $state(undefined);
   let tip: number | undefined = $state(undefined);
-  let tipAmount: number | undefined = $state(0);
-  let finalPrice: number | undefined = $state(0);
+  let subtotalCents = $derived(Math.round((subtotal ?? 0) * 100));
+  let tipCents = $derived(Math.round((subtotalCents * (tip ?? 0)) / 100));
+  let finalPrice = $derived(
+    subtotal === undefined ? 0 : (subtotalCents + tipCents + Math.round((tax ?? 0) * 100)) / 100,
+  );
 
-  let allowedTips = [15, 20, 25, 30];
-
-  function handleClear() {
-    price = undefined;
-    finalPrice = 0;
-  }
-
-  function calculateTip() {
-    let totalPrice = price;
-
-    if (typeof totalPrice !== 'number') {
-      finalPrice = 0;
-      return;
-    }
-
-    if (tip !== undefined) {
-      tipAmount = (totalPrice * tip) / 100;
-      totalPrice = totalPrice + tipAmount;
-    }
-
-    finalPrice = totalPrice ?? 0;
-  }
+  const allowedTips = [15, 20, 25, 30];
 
   function handleReset() {
-    price = undefined;
+    subtotal = undefined;
+    tax = undefined;
     tip = undefined;
-    tipAmount = 0;
-    finalPrice = 0;
 
     priceInput?.focus();
   }
@@ -53,12 +35,23 @@
 
 <Input
   name="price"
-  label="Price"
-  oninput={calculateTip}
-  bind:value={price}
-  onclick={handleClear}
+  label="Subtotal before tax"
+  bind:value={subtotal}
+  onclick={() => (subtotal = undefined)}
   bind:input={priceInput}
 />
+
+<div class="mt-4 w-full">
+  <label for="tax" class="mb-1 block text-sm text-white">Tax amount ($, optional)</label>
+  <input
+    id="tax"
+    type="number"
+    min="0"
+    step="0.01"
+    bind:value={tax}
+    class="w-full rounded-sm bg-white px-2 py-2 shadow-sm"
+  />
+</div>
 
 <ButtonInput
   items={allowedTips}
@@ -67,19 +60,16 @@
   placeholder="%"
   bind:value={tip}
   formatter={percentFormatter}
-  inputChange={(e) => {
-    tip = e;
-    calculateTip();
-  }}
+  inputChange={(value) => (tip = value)}
 />
 
-<PriceDisplay finalPrice={tipAmount} title="Tip Amount" />
+<PriceDisplay finalPrice={tipCents / 100} title="Tip Amount" />
 
 <PriceDisplay {finalPrice} />
 
 <button
   onclick={handleReset}
-  class="mt-4 w-full rounded-sm border border-red-400 bg-white px-4 py-2 font-bold text-red-600 shadow-sm"
+  class="mt-4 mb-20 w-full shrink-0 rounded-sm border border-red-400 bg-white px-4 py-2 font-bold text-red-600 shadow-sm"
 >
   Reset
 </button>
