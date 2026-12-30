@@ -23,16 +23,18 @@
   let cleanHref = $derived(href ? stegaClean(href) : '');
   let cleanSlug = $derived(slug?.current ? stegaClean(slug.current) : '');
 
-  // `resolve` only accepts internal pathnames; external URLs are used directly.
-  let isInternal = $derived(cleanHref.startsWith('/'));
+  let isInternal = $derived(cleanHref.startsWith('/') && !cleanHref.startsWith('//'));
 </script>
 
 {#if markType === 'internalLink'}
-  <a href={resolve(`/blogs/${cleanSlug}`)}>{@render children?.()}</a>
+  <a href={cleanSlug ? resolve('/blogs/[slug]', { slug: cleanSlug }) : resolve('/blogs')}>
+    {@render children?.()}
+  </a>
 {:else if blank}
   <a href={cleanHref} target="_blank" rel="external noopener noreferrer">{@render children?.()}</a>
 {:else if isInternal}
-  <a href={resolve(cleanHref as '/')}>{@render children?.()}</a>
+  <!-- eslint-disable-next-line svelte/no-navigation-without-resolve -- The CMS path is appended to the resolved app root. -->
+  <a href={`${resolve('/')}${cleanHref.slice(1)}`}>{@render children?.()}</a>
 {:else}
   <a href={cleanHref} rel="external noopener noreferrer">{@render children?.()}</a>
 {/if}

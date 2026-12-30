@@ -1,7 +1,7 @@
-import { sanityClient } from '$lib/sanityClient';
-import { getBlogSlugs } from '$lib/groq/getBlogSlugs';
-import { getProjectSlugs } from '$lib/groq/getProjectsSlugs';
-import { SITE_URL } from '$lib/seo';
+import { sanityClient } from '#lib/sanityClient.js';
+import { getBlogSlugs } from '#lib/groq/getBlogSlugs.js';
+import { getProjectSlugs } from '#lib/groq/getProjectsSlugs.js';
+import { SITE_URL } from '#lib/seo.js';
 
 interface BlogSlug {
   slug: string;

@@ -1,12 +1,12 @@
 <script lang="ts">
-  import BlockContent from '$lib/blockContent/BlockContent.svelte';
+  import BlockContent from '#lib/blockContent/BlockContent.svelte';
   import { type InputValue } from '@portabletext/svelte';
   import { resolve } from '$app/paths';
   import { stegaClean } from '@sanity/sveltekit';
   import { useQuery } from '@sanity/sveltekit/query';
-  import type { GetBlogBySlugResult } from '$lib/groq/sanity.types';
-  import Seo from '$lib/Seo.svelte';
-  import { absoluteUrl, blogPostingJsonLd } from '$lib/seo';
+  import type { GetBlogBySlugResult } from '#lib/groq/sanity.types.js';
+  import Seo from '#lib/Seo.svelte';
+  import { absoluteUrl, blogPostingJsonLd } from '#lib/seo.js';
 
   let { data } = $props();
   const query = $derived(useQuery<GetBlogBySlugResult>(data));

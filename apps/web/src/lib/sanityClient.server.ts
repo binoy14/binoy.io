@@ -1,10 +1,10 @@
-import { env } from '$env/dynamic/private';
-import { dev } from '$app/environment';
-import { sanityClient } from '$lib/sanityClient';
+import { SANITY_READ_TOKEN } from '$app/env/private';
+import { dev } from '$app/env';
+import { sanityClient } from '#lib/sanityClient.js';
 
-// Read at runtime via $env/dynamic/private so the token isn't required at
+// Read at runtime via $app/env/private so the token isn't required at
 // build/check time (CI has no token) and isn't inlined into the bundle.
-const token = env.SANITY_READ_TOKEN;
+const token = SANITY_READ_TOKEN;
 
 // Without a token the preview client can only read published content, so
 // Presentation will silently show no drafts. Fail loudly in dev instead.

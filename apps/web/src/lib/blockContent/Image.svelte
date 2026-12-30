@@ -1,7 +1,7 @@
 <script lang="ts">
   import type { CustomBlockComponentProps } from '@portabletext/svelte';
   import { Image } from '@unpic/svelte';
-  import type { SanityImageAsset } from '$lib/groq/sanity.types';
+  import type { SanityImageAsset } from '#lib/groq/sanity.types.js';
 
   interface Props {
     portableText: CustomBlockComponentProps<{

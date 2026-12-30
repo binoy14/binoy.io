@@ -1,5 +1,5 @@
-import { getBlogBySlug } from '$lib/groq/getBlogBySlug';
-import type { GetBlogBySlugResult } from '$lib/groq/sanity.types.js';
+import { getBlogBySlug } from '#lib/groq/getBlogBySlug.js';
+import type { GetBlogBySlugResult } from '#lib/groq/sanity.types.js';
 import { error } from '@sveltejs/kit';
 
 export async function load({ locals, params }) {
@@ -8,9 +8,7 @@ export async function load({ locals, params }) {
   });
 
   if (!initial.data) {
-    return error(404, {
-      message: 'Blog not found',
-    });
+    error(404, 'Blog not found');
   }
 
   return {

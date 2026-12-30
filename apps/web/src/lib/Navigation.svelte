@@ -1,6 +1,6 @@
 <script lang="ts">
   import classnames from 'classnames';
-  import { page } from '$app/stores';
+  import { page } from '$app/state';
   import { type NavLinks } from './navigationTypes';
   import MdClose from '~icons/mdi/close';
   import MdMenu from '~icons/mdi/menu';
@@ -21,8 +21,8 @@
 
   let linkClasses = classnames('font-mono', 'text-xs', 'transition-colors');
 
-  function linkColorClasses(link: string) {
-    const isActive = $page.url.pathname === `/${link}`;
+  function linkColorClasses(link: NavLinks['link']) {
+    const isActive = page.route.id === link;
     return classnames(linkClasses, {
       'text-terminal-accent': isActive,
       'text-terminal-muted hover:text-terminal-text': !isActive,
@@ -30,7 +30,7 @@
   }
 
   let bashPath = $derived(
-    $page.url.pathname === '/' ? '/Users/binoy' : `/Users/binoy${$page.url.pathname}`,
+    page.url.pathname === '/' ? '/Users/binoy' : `/Users/binoy${page.url.pathname}`,
   );
 </script>
 
@@ -46,7 +46,7 @@
     <ul class="hidden gap-6 sm:flex">
       {#each links as navLink (navLink.link)}
         <li class={linkColorClasses(navLink.link)}>
-          <a href={resolve(`/${navLink.link}` as '/')}>./{navLink.text.toLowerCase()}</a>
+          <a href={resolve(navLink.link)}>./{navLink.text.toLowerCase()}</a>
         </li>
       {/each}
     </ul>
@@ -87,7 +87,7 @@
   >
     {#each links as navLink (navLink.link)}
       <li class={linkColorClasses(navLink.link)}>
-        <a href={resolve(`/${navLink.link}` as '/')}>./{navLink.text.toLowerCase()}</a>
+        <a href={resolve(navLink.link)}>./{navLink.text.toLowerCase()}</a>
       </li>
     {/each}
   </ul>

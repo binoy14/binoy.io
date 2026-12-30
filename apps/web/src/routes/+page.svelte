@@ -3,9 +3,9 @@
   import { resolve } from '$app/paths';
   import { stegaClean } from '@sanity/sveltekit';
   import { useQuery } from '@sanity/sveltekit/query';
-  import type { GetProjectsResult } from '$lib/groq/sanity.types';
-  import Seo from '$lib/Seo.svelte';
-  import { personJsonLd, websiteJsonLd } from '$lib/seo';
+  import type { GetProjectsResult } from '#lib/groq/sanity.types.js';
+  import Seo from '#lib/Seo.svelte';
+  import { personJsonLd, websiteJsonLd } from '#lib/seo.js';
 
   let { data } = $props();
   const query = $derived(useQuery<GetProjectsResult>(data));
@@ -57,7 +57,7 @@
       <a
         class="project-card border-terminal-border bg-terminal-panel flex flex-col overflow-hidden rounded-lg border text-inherit no-underline"
         style="animation-delay:{3200 + i * 100}ms"
-        href={resolve(`/project/${stegaClean(project.slug.current)}`)}
+        href={resolve('/project/[slug]', { slug: stegaClean(project.slug.current) })}
       >
         <div class="bg-terminal-bg aspect-video w-full overflow-hidden">
           {#if project.featuredImage.asset?.url}
