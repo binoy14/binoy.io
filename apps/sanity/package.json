@@ -14,7 +14,7 @@
   },
   "dependencies": {
     "@sanity/client": "catalog:",
-    "@sanity/code-input": "^8.0.3",
+    "@sanity/code-input": "^8.0.4",
     "@sanity/image-url": "catalog:",
     "@sanity/vision": "^7.1.0",
     "groq": "catalog:",
