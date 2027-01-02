@@ -45,7 +45,7 @@
     "highlight.js": "^11.13.0",
     "svelte": "catalog:",
     "svelte-check": "catalog:",
-    "svelte-highlight": "^8.0.1",
+    "svelte-highlight": "^8.0.3",
     "tailwindcss": "catalog:",
     "tslib": "catalog:",
     "typescript": "catalog:",

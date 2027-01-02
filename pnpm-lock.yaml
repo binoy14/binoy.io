@@ -217,7 +217,7 @@ catalogs:
       specifier: ^7.1.0
       version: 7.1.0
     svelte:
-      specifier: ^5.63.0
+      specifier: ^5.64.0
       version: 5.64.0
     svelte-check:
       specifier: ^4.8.2
@@ -459,7 +459,7 @@ importers:
         specifier: 'catalog:'
         version: 4.8.2(picomatch@4.0.7)(svelte@5.64.0(@typescript-eslint/types@8.79.0))(typescript@6.0.3)
       svelte-highlight:
-        specifier: ^8.0.1
+        specifier: ^8.0.3
         version: 8.0.3(svelte@5.64.0(@typescript-eslint/types@8.79.0))
       tailwindcss:
         specifier: 'catalog:'
