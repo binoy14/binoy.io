@@ -16,8 +16,8 @@
     "eslint": "catalog:",
     "husky": "^9.1.7",
     "lint-staged": "^17.7.1",
-    "oxfmt": "^0.84.0",
-    "turbo": "^2.11.17"
+    "oxfmt": "^0.85.0",
+    "turbo": "^2.11.18"
   },
   "lint-staged": {
     "*.{js,jsx,ts,tsx,svelte,css,json,md}": "oxfmt --no-error-on-unmatched-pattern"
