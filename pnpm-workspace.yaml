@@ -52,7 +52,7 @@ catalog:
   eslint: '^10.17.0'
   globals: '^17.15.1'
   groq: '^7.1.0'
-  svelte: '^5.63.0'
+  svelte: '^5.64.0'
   svelte-check: '^4.8.2'
   tailwindcss: '^4.3.5'
   tslib: '^2.9.1'
